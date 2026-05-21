@@ -74,15 +74,3 @@ organizador-de-arquivos/
 ├── organizer.py   # Script principal
 └── README.md      # Documentação
 ```
-
-## 💡 Possíveis melhorias futuras
-
-- [ ] Modo `--dry-run` para simular sem mover arquivos
-- [ ] Organização por data de criação
-- [ ] Suporte a subpastas recursivas
-- [ ] Interface gráfica com `tkinter`
-- [ ] Log em arquivo `.txt` com histórico
-
-## 📄 Licença
-
-MIT — fique à vontade para usar, modificar e distribuir.
